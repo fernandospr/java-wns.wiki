@@ -10,3 +10,10 @@ To use java-wns in your project, please add the following dependency to your pom
 </dependency>
 ```
 
+## Installation from source code
+Obtain the source code from https://github.com/fernandospr/java-wns either by cloning the repository or downloading the zip file.
+
+Then execute:
+```
+$ mvn install -Dgpg.skip=true
+```

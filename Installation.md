@@ -1,6 +1,5 @@
-java-wns is available on the Central Maven Repository.
-
 ## Maven installation
+java-wns is available on the Central Maven Repository.
 To use java-wns in your project, please add the following dependency to your pom.xml file:
 ```
 <dependency>
@@ -10,10 +9,20 @@ To use java-wns in your project, please add the following dependency to your pom
 </dependency>
 ```
 
-## Installation from source code
-Obtain the source code from https://github.com/fernandospr/java-wns either by cloning the repository or downloading the zip file.
+## Installation through binaries
+**<a href="http://search.maven.org/remotecontent?filepath=com/github/fernandospr/java-wns/1.0/java-wns-1.0-jar-with-dependencies.jar">java-wns-1.0-jar-with-dependencies.jar</a>**
 
-Then execute:
-```
-$ mvn install -Dgpg.skip=true
-```
+**<a href="http://search.maven.org/remotecontent?filepath=com/github/fernandospr/java-wns/1.0/java-wns-1.0.jar">java-wns-1.0.jar</a>** (without the dependencies)
+
+**Dependencies**
+* jersey-client-1.8.jar
+* jersey-core-1.8.jar
+* jackson-jaxrs-1.9.11.jar
+* jackson-core-asl-1.9.11.jar
+* jacson-mapper-asl-1.9.11.jar
+
+
+### Documentation and sources
+**<a href="http://search.maven.org/remotecontent?filepath=com/github/fernandospr/java-wns/1.0/java-wns-1.0-javadoc.jar">java-wns-1.0-javadoc.jar</a>**
+
+**<a href="http://search.maven.org/remotecontent?filepath=com/github/fernandospr/java-wns/1.0/java-wns-1.0-sources.jar">java-wns-1.0-sources.jar</a>**

@@ -1,4 +1,13 @@
-## Maven installation
+### Installation through source code
+Clone this repository.
+
+java-wns is a Maven project, so you can execute:
+```
+mvn install -DskipTests=true -Dgpg.skip=true
+```
+
+
+### Installation through Central Maven Repository
 java-wns is available on the Central Maven Repository.
 To use java-wns in your project, please add the following dependency to your pom.xml file:
 ```
@@ -9,7 +18,7 @@ To use java-wns in your project, please add the following dependency to your pom
 </dependency>
 ```
 
-## Installation through binaries
+### Installation through binaries
 **<a href="http://search.maven.org/remotecontent?filepath=com/github/fernandospr/java-wns/1.0/java-wns-1.0-jar-with-dependencies.jar">java-wns-1.0-jar-with-dependencies.jar</a>**
 
 **<a href="http://search.maven.org/remotecontent?filepath=com/github/fernandospr/java-wns/1.0/java-wns-1.0.jar">java-wns-1.0.jar</a>** (without the dependencies)

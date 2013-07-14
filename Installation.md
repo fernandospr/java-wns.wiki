@@ -14,14 +14,14 @@ To use java-wns in your project, please add the following dependency to your pom
 <dependency>
 	<groupId>com.github.fernandospr</groupId>
 	<artifactId>java-wns</artifactId>
-	<version>1.0</version>
+	<version>1.1</version>
 </dependency>
 ```
 
 ### Installation through binaries
-**<a href="http://search.maven.org/remotecontent?filepath=com/github/fernandospr/java-wns/1.0/java-wns-1.0-jar-with-dependencies.jar">java-wns-1.0-jar-with-dependencies.jar</a>**
+**<a href="http://search.maven.org/remotecontent?filepath=com/github/fernandospr/java-wns/1.1/java-wns-1.1-jar-with-dependencies.jar">java-wns-1.1-jar-with-dependencies.jar</a>**
 
-**<a href="http://search.maven.org/remotecontent?filepath=com/github/fernandospr/java-wns/1.0/java-wns-1.0.jar">java-wns-1.0.jar</a>** (without the dependencies)
+**<a href="http://search.maven.org/remotecontent?filepath=com/github/fernandospr/java-wns/1.1/java-wns-1.1.jar">java-wns-1.1.jar</a>** (without the dependencies)
 
 **Dependencies**
 * jersey-client-1.8.jar
@@ -32,6 +32,6 @@ To use java-wns in your project, please add the following dependency to your pom
 
 
 ### Documentation and sources
-**<a href="http://search.maven.org/remotecontent?filepath=com/github/fernandospr/java-wns/1.0/java-wns-1.0-javadoc.jar">java-wns-1.0-javadoc.jar</a>**
+**<a href="http://search.maven.org/remotecontent?filepath=com/github/fernandospr/java-wns/1.1/java-wns-1.1-javadoc.jar">java-wns-1.1-javadoc.jar</a>**
 
-**<a href="http://search.maven.org/remotecontent?filepath=com/github/fernandospr/java-wns/1.0/java-wns-1.0-sources.jar">java-wns-1.0-sources.jar</a>**
+**<a href="http://search.maven.org/remotecontent?filepath=com/github/fernandospr/java-wns/1.1/java-wns-1.1-sources.jar">java-wns-1.1-sources.jar</a>**

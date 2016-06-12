@@ -25,6 +25,6 @@ To use java-wns in your project, please add the following dependency to your pom
 
 
 ### Documentation and sources
-**<a href="http://search.maven.org/remotecontent?filepath=com/github/fernandospr/java-wns/1.4.0/java-wns-1.4.10-javadoc.jar">java-wns-1.4.0-javadoc.jar</a>**
+**<a href="http://search.maven.org/remotecontent?filepath=com/github/fernandospr/java-wns/1.4.0/java-wns-1.4.0-javadoc.jar">java-wns-1.4.0-javadoc.jar</a>**
 
 **<a href="http://search.maven.org/remotecontent?filepath=com/github/fernandospr/java-wns/1.4.0/java-wns-1.4.0-sources.jar">java-wns-1.4.0-sources.jar</a>**
